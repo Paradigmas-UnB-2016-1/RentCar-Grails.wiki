@@ -4,3 +4,4 @@ O projeto foi desenvolvido em duas semanas por uma equipe de 3 integrantes todos
 
 Foram desenvolvidos alguns diagramas que serviram de base para o desenvolvimento da aplicação esses diagramas podem ser acessados na barra lateral ou no link abaixo
 
+[Diagramas](Diagramas)
